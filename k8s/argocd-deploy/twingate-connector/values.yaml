@@ -14,7 +14,7 @@ vault-auth:
 
 connector:
   connector:
-    image:
-      tag: 1.85.0
     network: rannet
     existingSecret: env-secrets
+  image:
+    tag: 1.97.0
