@@ -240,7 +240,7 @@ komga:
           image:
             pullPolicy: Always
             repository: ghcr.io/gotson/komga
-            tag: 1.29.1
+            tag: 1.30.3
 
           env:
             KOMGA_DATABASE_CHECKLOCALFILESYSTEM: "FALSE"
